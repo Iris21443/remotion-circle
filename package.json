@@ -1,0 +1,20 @@
+{
+  "name": "remotion-circle",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render src/index.ts CircleAnimation out/video.mp4",
+    "upgrade": "npx remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.438",
+    "react": "^19",
+    "react-dom": "^19",
+    "remotion": "4.0.438"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "typescript": "^5"
+  }
+}
